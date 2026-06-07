@@ -1,0 +1,61 @@
+# Environment — ignore actual key files, keep the example template
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results — keep summary.csv, ignore per-model JSON files
+results/pubmedqa/*.json
+results/medqa/*.json
+
+# Model cache (HHEM downloads to HF cache, not here)
+*.pt
+*.bin
+*.safetensors
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Ruff
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Internal planning / agent prompt files
+PRD.md
+CLAUDE_CODE_PROMPT.md

@@ -1,0 +1,14 @@
+anthropic>=0.40.0
+openai>=1.40.0
+datasets>=3.0.0
+transformers>=4.45.0
+torch>=2.4.0
+rank-bm25>=0.2.2
+huggingface_hub>=0.25.0
+pydantic>=2.8.0
+pandas>=2.2.0
+numpy>=2.0.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+matplotlib>=3.9.0
+ruff>=0.6.0

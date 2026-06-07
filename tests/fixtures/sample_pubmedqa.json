@@ -1,0 +1,112 @@
+[
+  {
+    "id": "11752870",
+    "question": "Does aspirin reduce the risk of myocardial infarction in patients with coronary artery disease?",
+    "context_sentences": [
+      "Aspirin inhibits platelet aggregation by irreversibly blocking cyclooxygenase-1.",
+      "Multiple randomized controlled trials have evaluated aspirin in secondary prevention.",
+      "The risk of myocardial infarction was significantly reduced in aspirin-treated patients."
+    ],
+    "long_answer": "Aspirin significantly reduces the risk of myocardial infarction in patients with established coronary artery disease through its antiplatelet effects.",
+    "gold_answer": "yes"
+  },
+  {
+    "id": "14499984",
+    "question": "Is metformin effective for weight loss in non-diabetic obese patients?",
+    "context_sentences": [
+      "Metformin is a biguanide antihyperglycemic agent used in type 2 diabetes management.",
+      "Studies in non-diabetic obese patients showed modest weight reduction.",
+      "The effect on weight was not clinically significant in all patient populations."
+    ],
+    "long_answer": "Metformin produces modest weight loss in non-diabetic obese patients, but the effect is generally not clinically significant compared to lifestyle interventions.",
+    "gold_answer": "maybe"
+  },
+  {
+    "id": "17698846",
+    "question": "Does smoking cessation reduce the risk of lung cancer in former smokers?",
+    "context_sentences": [
+      "Smoking is the leading cause of preventable lung cancer worldwide.",
+      "Cessation reduces cumulative carcinogen exposure over time.",
+      "Former smokers retain elevated risk for decades compared to never-smokers."
+    ],
+    "long_answer": "Smoking cessation reduces but does not eliminate the risk of lung cancer; former smokers remain at elevated risk for many years after quitting.",
+    "gold_answer": "yes"
+  },
+  {
+    "id": "19346498",
+    "question": "Is vitamin D supplementation effective for preventing type 2 diabetes?",
+    "context_sentences": [
+      "Vitamin D receptors are expressed in pancreatic beta cells.",
+      "Observational studies suggest an association between low vitamin D and diabetes risk.",
+      "Randomized trials of vitamin D supplementation have not shown consistent prevention of type 2 diabetes."
+    ],
+    "long_answer": "Current evidence from randomized controlled trials does not support vitamin D supplementation as an effective strategy for preventing type 2 diabetes.",
+    "gold_answer": "no"
+  },
+  {
+    "id": "20574415",
+    "question": "Can statins reduce cardiovascular mortality in elderly patients over 75 years?",
+    "context_sentences": [
+      "Statins lower LDL cholesterol and have anti-inflammatory properties.",
+      "Evidence for statin benefit in primary prevention in the elderly is mixed.",
+      "Some trials show benefit in secondary prevention in older patients."
+    ],
+    "long_answer": "The evidence for statin therapy in patients over 75 is mixed; benefit appears more consistent in secondary prevention settings than in primary prevention.",
+    "gold_answer": "maybe"
+  },
+  {
+    "id": "21368088",
+    "question": "Does regular aerobic exercise improve cognitive function in older adults?",
+    "context_sentences": [
+      "Aerobic exercise increases cerebral blood flow and neurogenesis.",
+      "Multiple meta-analyses report cognitive benefits in older adults from regular exercise.",
+      "Improvements were observed in executive function, memory, and processing speed."
+    ],
+    "long_answer": "Regular aerobic exercise consistently improves cognitive function in older adults, particularly in domains of executive function and memory.",
+    "gold_answer": "yes"
+  },
+  {
+    "id": "22378928",
+    "question": "Is low-dose naltrexone effective for treating fibromyalgia?",
+    "context_sentences": [
+      "Naltrexone at low doses may have anti-inflammatory and analgesic properties.",
+      "Pilot studies have shown modest reductions in fibromyalgia symptoms.",
+      "Larger randomized controlled trials are lacking."
+    ],
+    "long_answer": "Preliminary evidence suggests low-dose naltrexone may reduce fibromyalgia symptoms, but robust evidence from large trials is insufficient to draw definitive conclusions.",
+    "gold_answer": "maybe"
+  },
+  {
+    "id": "23644498",
+    "question": "Does sleep deprivation increase the risk of obesity?",
+    "context_sentences": [
+      "Sleep deprivation alters leptin and ghrelin levels, increasing appetite.",
+      "Epidemiological studies link short sleep duration with higher BMI.",
+      "Experimental sleep restriction increases caloric intake in controlled settings."
+    ],
+    "long_answer": "Sleep deprivation increases obesity risk through hormonal dysregulation of appetite and increased caloric intake.",
+    "gold_answer": "yes"
+  },
+  {
+    "id": "24918238",
+    "question": "Is acupuncture effective for treating chronic low back pain?",
+    "context_sentences": [
+      "Acupuncture involves needle insertion at specific body points.",
+      "Systematic reviews report modest but significant pain reduction compared to sham acupuncture.",
+      "Effects on functional disability are less consistent across trials."
+    ],
+    "long_answer": "Acupuncture provides modest short-term pain relief for chronic low back pain compared to sham controls, though the clinical significance is debated.",
+    "gold_answer": "maybe"
+  },
+  {
+    "id": "26306700",
+    "question": "Does breastfeeding reduce the risk of childhood obesity?",
+    "context_sentences": [
+      "Breastfed infants develop distinct gut microbiota compared to formula-fed infants.",
+      "Meta-analyses generally show a protective association between breastfeeding and obesity.",
+      "The effect size is modest and may be confounded by socioeconomic factors."
+    ],
+    "long_answer": "Breastfeeding is associated with a modest reduction in childhood obesity risk, though the relationship may be partially explained by confounding factors.",
+    "gold_answer": "yes"
+  }
+]
